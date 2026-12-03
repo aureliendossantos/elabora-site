@@ -1,6 +1,63 @@
 [
   {
     "schemaVersion": 1,
+    "version": "0.7.2",
+    "date": "2026-12-03",
+    "core": {
+      "revision": "92cbea3816c052672f5630304f84caf5b6148049",
+      "version": "0.2.0"
+    },
+    "title": {
+      "en": "Elabora 0.7.2: modules in Safari, going home",
+      "fr": "Elabora 0.7.2 : les modules dans Safari, le retour à l’accueil"
+    },
+    "highlights": {
+      "en": [
+        "Safari: a module you left opens again normally",
+        "Going home closes the module, browser hidden or not"
+      ],
+      "fr": [
+        "Safari : un module quitté se rouvre normalement",
+        "L’accueil ferme le module, navigateur caché ou non"
+      ]
+    },
+    "entries": [
+      {
+        "id": "safari-module-reopens",
+        "kind": "fix",
+        "source": "app",
+        "text": {
+          "en": "In Safari, a module you open again by its address after going back or forward no longer says it is open in another tab.",
+          "fr": "Dans Safari, un module rouvert par son adresse après un retour ou une avance dans l’historique ne dit plus qu’il est ouvert dans un autre onglet."
+        }
+      },
+      {
+        "id": "home-in-hidden-browser",
+        "kind": "fix",
+        "source": "app",
+        "text": {
+          "en": "In a browser hidden behind another application, going home from a module closes it: it no longer stays open, kept for other tabs, under the home’s address.",
+          "fr": "Dans un navigateur caché derrière une autre application, revenir à l’accueil ferme bien le module : il ne reste plus ouvert, gardé pour d’autres onglets, sous l’adresse de l’accueil."
+        }
+      },
+      {
+        "id": "webkit-resize-loop",
+        "kind": "technical",
+        "source": "app",
+        "text": {
+          "en": "In Safari and other WebKit browsers, a module opens without the « ResizeObserver loop » error: the dock’s height is set before the canvas is measured.",
+          "fr": "Dans Safari et les autres navigateurs WebKit, un module s’ouvre sans l’erreur « ResizeObserver loop » : la hauteur du dock est fixée avant la mesure du canevas."
+        }
+      }
+    ],
+    "announce": true,
+    "signed": {
+      "windows": false,
+      "mac": false
+    }
+  },
+  {
+    "schemaVersion": 1,
     "version": "0.7.1",
     "date": "2026-11-28",
     "core": {
