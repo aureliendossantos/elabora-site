@@ -2,7 +2,7 @@
 title: "Politique de confidentialité"
 lang: fr
 slug: confidentialite
-updated: 2026-11-28
+updated: 2026-12-03
 ---
 
 Cette page dit quelles données Elabora traite, pourquoi, sur quelle base, combien de temps, et comment exercer vos droits. Elle couvre le site `elabora.studio`, les comptes d'auteur, la publication et la relecture des modules, les projets d'équipe, l'éditeur en ligne, le connecteur pour les IA, les modules publiés sur `<poignée>.elabora.page` et l'application de bureau.
@@ -141,7 +141,7 @@ Vos modules restent sur votre ordinateur, sauf les projets que vous partagez ave
 | Les voix et les sons d'ElevenLabs : votre clé, les textes à dire, les réglages | ElevenLabs, sous votre compte et ses conditions | Seulement sur un geste (le vôtre, ou celui de votre assistant d'IA si vous l'y autorisez) |
 | La demande confiée à votre assistant d'IA extérieur (comme Claude ou Codex) | Son application, puis son fournisseur, sous votre abonnement | Quand vous lui confiez une tâche |
 | Le chat : votre demande et ce que l'agent lit du module pour y répondre. Une tâche courte : le texte à traduire, ou l'image à décrire | Un service d'IA gratuit, sans compte ni clé | À chaque demande ou tâche que vous lancez |
-| Les pages web que l'agent lit pour votre demande | Le site de chaque page, depuis votre ordinateur | Quand l'agent en a besoin et que vous avez autorisé ce site |
+| Les pages web que l'agent lit pour votre demande | Le site de chaque page, depuis votre ordinateur | Quand l'agent en a besoin et que vous avez autorisé ce site. Le chat ne fait pas de recherche sur le web |
 | Les programmes et modèles que l'application télécharge (voix, alignement, transcription, agent du chat) | Des dépôts publics de logiciels et de modèles | Quand vous les téléchargez ou vous en servez pour la première fois ; pour les mettre à jour, si les mises à jour automatiques sont activées |
 | La publication, la revue et les projets d'équipe (sections 2 à 4) | Elabora | Quand vous vous connectez, publiez, gérez une revue ou travaillez dans un projet d'équipe |
 | La recherche et le téléchargement des mises à jour | Le dépôt public des versions d'Elabora | Au lancement, puis régulièrement ; le téléchargement, si les mises à jour automatiques sont activées |

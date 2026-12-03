@@ -2,7 +2,7 @@
 title: "Conditions d'utilisation"
 lang: fr
 slug: conditions
-updated: 2026-11-27
+updated: 2026-12-03
 ---
 
 Ces conditions s'appliquent aux services en ligne d'Elabora :

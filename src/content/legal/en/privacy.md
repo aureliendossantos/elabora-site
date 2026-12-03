@@ -2,7 +2,7 @@
 title: "Privacy policy"
 lang: en
 slug: privacy
-updated: 2026-11-28
+updated: 2026-12-03
 ---
 
 This page says what data Elabora processes, why, on what basis, for how long, and how to exercise your rights. It covers the `elabora.studio` site, author accounts, publishing and reviewing courses, team projects, the online editor, the connector for AI, the courses published on `<handle>.elabora.page` and the desktop app.
@@ -141,7 +141,7 @@ Your courses stay on your computer, except the projects you share with a team (s
 | ElevenLabs voices and sounds: your key, the texts to say, the settings | ElevenLabs, under your account and its terms | Only on a gesture (yours, or your AI assistant's if you allow it) |
 | The request given to your outside AI assistant (such as Claude or Codex) | Its app, then its provider, under your subscription | When you hand it a task |
 | The chat: your request and what the agent reads of the course to answer it. A short task: the text to translate, or the image to describe | A free AI service, with no account or key | At each request or task you start |
-| Web pages the agent reads for your request | Each page's site, from your computer | When the agent needs them and you have allowed that site |
+| Web pages the agent reads for your request | Each page's site, from your computer | When the agent needs them and you have allowed that site. The chat does no web search |
 | The programs and models the app downloads (voice, alignment, transcription, the chat's agent) | Public software and model repositories | When you download them or first use them; to update them, if automatic updates are on |
 | Publishing, review and team projects (sections 2 to 4) | Elabora | When you sign in, publish, manage a review or work in a team project |
 | Checking for and downloading updates | The public repository of Elabora's versions | At launch, then regularly; the download, if automatic updates are on |

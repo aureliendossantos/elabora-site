@@ -2,7 +2,7 @@
 title: "Terms of use"
 lang: en
 slug: terms
-updated: 2026-11-27
+updated: 2026-12-03
 ---
 
 These terms apply to Elabora's online services:
