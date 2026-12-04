@@ -2,7 +2,7 @@
 title: "Politique de confidentialité"
 lang: fr
 slug: confidentialite
-updated: 2026-12-03
+updated: 2026-12-04
 ---
 
 Cette page dit quelles données Elabora traite, pourquoi, sur quelle base, combien de temps, et comment exercer vos droits. Elle couvre le site `elabora.studio`, les comptes d'auteur, la publication et la relecture des modules, les projets d'équipe, l'éditeur en ligne, le connecteur pour les IA, les modules publiés sur `<poignée>.elabora.page` et l'application de bureau.
@@ -57,6 +57,8 @@ Vos commentaires sont vus par l'auteur et par les personnes qui ont le lien. L'a
 **Les organisations et les équipes.** Une organisation regroupe des équipes. Nous gardons leur nom, leurs membres et leur rôle, leurs sièges et leurs invitations. Une invitation ne garde pas l'adresse invitée, seulement son empreinte, et expire après **14 jours**.
 
 **Les projets d'équipe.** Un projet partagé avec une équipe est stocké sur nos serveurs, dans l'Union européenne : ses fichiers, ses médias et l'historique de ses changements, qui dit qui a fait chaque changement et quand, une IA comprise. Pendant que vous travaillez dans un projet, les autres membres voient que vous êtes là et où vous travaillez. De votre présence, nous ne gardons que le fait que vous êtes connecté.
+
+**Ce que le serveur construit et transcrit.** Quand vous lui demandez de construire quelque chose à partir d'un projet, ou de transcrire un enregistrement, le serveur le fait dans l'Union européenne, sans accès à Internet, et efface sa copie du projet dès la fin. Il garde le résultat au plus **7 jours**, pour que vous puissiez le récupérer. Ce qu'il prépare pour le web reste avec l'équipe ou le projet, et part avec eux.
 
 **Qui voit quoi.**
 

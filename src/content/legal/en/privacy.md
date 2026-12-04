@@ -2,7 +2,7 @@
 title: "Privacy policy"
 lang: en
 slug: privacy
-updated: 2026-12-03
+updated: 2026-12-04
 ---
 
 This page says what data Elabora processes, why, on what basis, for how long, and how to exercise your rights. It covers the `elabora.studio` site, author accounts, publishing and reviewing courses, team projects, the online editor, the connector for AI, the courses published on `<handle>.elabora.page` and the desktop app.
@@ -57,6 +57,8 @@ Your comments are seen by the author and by the people who have the link. The au
 **Organisations and teams.** An organisation groups teams. We keep their names, their members and roles, their seats and their invitations. An invitation does not keep the invited address, only its hash, and expires after **14 days**.
 
 **Team projects.** A project shared with a team is stored on our servers, in the European Union: its files, its media and the history of its changes, which says who made each change and when, an AI included. While you work in a project, the other members see that you are there and where you are working. Of your presence, we keep only the fact that you are online.
+
+**What the server builds and transcribes.** When you ask it to build something from a project, or to transcribe a recording, the server does it in the European Union, without Internet access, and erases its copy of the project as soon as it is done. It keeps the result for at most **7 days**, so that you can retrieve it. What it prepares for the web stays with the team or the project, and leaves with them.
 
 **Who sees what.**
 
